@@ -104,6 +104,15 @@
           "license": "MIT",
           "zipSHA256": "dabba4ad2c6e35b2f52c3f04b2511132daea5d4368f0b4239599153aea67b69c",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.avionblock.opussharp-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.avionblock.opussharp",
+          "displayName": "avionblock opussharp",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "opus port by AvionBlock https://github.com/AvionBlock/OpusSharp",
+          "license": "MIT",
+          "zipSHA256": "c8710a0fbd873bfdb662b2fb71fbfdacadcd5b8cb1bc6c84acfcd28b74e1cf25",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.avionblock.opussharp-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -295,6 +304,23 @@
           },
           "zipSHA256": "41da81257c6b4ed30ff9e9e02eb46fa152fa397e4fa495c88b41dfe5385689eb",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.addon.snapcontrols-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.addon.snapcontrols",
+          "displayName": "Basis Snap Controls",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Add-on snap-detent controls for Basis worlds: rotary knobs, levers, switches, and per-detent activation targets driven by snap-point markers.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "9fb30b9c897f35265415bd96547b3c3db1f26afb4c62b7f4c59ff6043c6869ce",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.addon.snapcontrols-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -519,6 +545,26 @@
           },
           "zipSHA256": "710f517875f985bae488cdd73922e6253e8f45f84808244db338d4ec2538b12d",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.bundlemanagement-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.bundlemanagement",
+          "displayName": "Basis Bundle Management",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Basis Bundle Management for loading and unloading bundles",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "73f94428448ee3cbfeda77ab081fe6a78d3d6ffd9c1bc028b61437c8fed336b6",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.bundlemanagement-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -732,6 +778,25 @@
           },
           "zipSHA256": "5f8593bf1564cf68752617b84f3e47ee8d0e777540bdfe7f5808b61530aa6717",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.common-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.common",
+          "displayName": "Basis Common",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Used by the framework as common useful data types and structs",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "6cc908912af11ae075581c1a7e5a646ebddb94796cae5e26c897d969942261bc",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.common-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -934,6 +999,24 @@
           },
           "zipSHA256": "0aac9e19ced1e33c673745e31f1d2aa4dc840b0315f2327ea5c2daedb77f28a1",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.eeriemovement-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.eeriemovement",
+          "displayName": "Basis Eerie Movement",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Full-body IK solver for the Basis framework: spine, arms, legs and the anatomical cores behind them. Framework-free by design - the runtime assembly depends only on Unity math/collections, so the solver can be tested and driven without the rest of Basis.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.gizmos": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "fcb272beba0900ffa1c6c1b05a90f77250eb2de3f5c1632fa38d6e023618503f",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.eeriemovement-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -1268,6 +1351,36 @@
           },
           "zipSHA256": "ac1f63b6f4fad7c4a534d0522fe033b958779cc3a0ecacd5dbc3b55376f4239c",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.eventdriver-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.eventdriver",
+          "displayName": "Basis Event Driver",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "This system drives the entire pipeline of basis events and timings",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.render-pipelines.universal": "17.4.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.gizmos": "0.0.1-dev.2026.W52.13",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W52.13",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W52.13",
+            "com.steam.steamaudio": "0.0.1-dev.2026.W52.13",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W52.13",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "5c7c988fd3ad2eb0bd24f6d87da23d39b327def7fbca3ab702feb9fed8ced94e",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.eventdriver-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -1591,6 +1704,35 @@
           },
           "zipSHA256": "1426b5147bb55624b6f695cb0c6c0daa8f25cbdc2d1fb5e36ffb70d4fb9f8972",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.examples-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.examples",
+          "displayName": "Basis Examples",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "examples for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.render-pipelines.universal": "17.4.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.gizmos": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W52.13"
+          },
+          "zipSHA256": "c2abffcd725ac92a08cc16f7d8bca97ce7f450b478c07fce4f545dde8efd7a76",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.examples-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -1958,6 +2100,39 @@
           },
           "zipSHA256": "a03ba28d4589b5a0c8719e57c877aaec88ded16664f8bb724e896ba15ec46cc5",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.framework.editor-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.framework.editor",
+          "displayName": "Basis Framework Editor",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Editor Folder for basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.bundlemanagement": "0.0.1-dev.2026.W52.13",
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W52.13",
+            "com.basis.eventdriver": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W52.13",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W52.13",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W52.13"
+          },
+          "zipSHA256": "a239438a966e90f6331c5e8630e5a54b66a3182cdbe4b36e9d838d6caa51a2d2",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.framework.editor-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -2490,6 +2665,54 @@
           },
           "zipSHA256": "e53c159e9f078f14443fe6b84c501a124ba080cf1db775cfd284190b05112ebf",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.framework-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.framework",
+          "displayName": "Basis Framework",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0",
+            "com.unity.xr.management": "4.5.4",
+            "com.unity.test-framework": "1.0.0"
+          },
+          "vpmDependencies": {
+            "com.avionblock.opussharp": "0.0.1-dev.2026.W52.13",
+            "com.basis.bundlemanagement": "0.0.1-dev.2026.W52.13",
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework.editor": "0.0.1-dev.2026.W52.13",
+            "com.basis.gizmos": "0.0.1-dev.2026.W52.13",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W52.13",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.basis.settings": "1.0.0-dev.2026.W52.13",
+            "com.basis.shim": "0.0.1-dev.2026.W52.13",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W52.13",
+            "com.cqf.urpvolumetricfog": "0.5.6-dev.2026.W52.13",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W52.13",
+            "com.steam.steamaudio": "0.0.1-dev.2026.W52.13",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W52.13",
+            "com.xiph.rnnoise": "0.0.1-dev.2026.W52.13",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W52.13",
+            "org.basisvr.k4os.compression.lz4": "1.3.8-dev.2026.W52.13",
+            "com.basis.textmeshpro": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "0322bd5e1f6481cf26a8b1c3dd40124632d594bc6110ac766de0b724788461b2",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.framework-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -2703,6 +2926,25 @@
           },
           "zipSHA256": "8fcfb2353cf383d55c6ec31d48362c327197cfe3e400f1af1b23469f51ec8b17",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.gizmos-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.gizmos",
+          "displayName": "Basis Gizmos",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Gizmos for basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "dd93c75ff23ee607667db0a735ffd4197298cc73be96c7304f52ba1a87c7ae5e",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.gizmos-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -2883,6 +3125,22 @@
           },
           "zipSHA256": "a5cc816a88595a25bc569d59de707c5db58efd59d81be4a7457c2ae2fe2b96e1",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.integration.audiolink-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.integration.audiolink",
+          "displayName": "Basis AudioLink Integration",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Basis-side AudioLink integration: CPU-readback reactive components that drive Light intensity/color and renderer materials from AudioLink bands, plus a republisher that keeps AudioLink globals resolving across Desktop/VR mode switches. Compiles only when both com.basis.framework and com.llealloo.audiolink are present. When com.basis.globalillumination is also present, a Reactive GI Emitter component drives a BasisGlobalIlluminationEmitter so AudioLink lights can bounce music-reactive colour through either GI mode.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.llealloo.audiolink": "3.1.2-dev.2026.W52.13"
+          },
+          "zipSHA256": "0a1144b2fb5ede8efd385d4e1ea8c0c0bbfe1cdea4cc98fc1a04142dd34761f4",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.integration.audiolink-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -3184,6 +3442,33 @@
           },
           "zipSHA256": "844316055058d074aa2d301cfa6fe4b563bebbac4c53758d1cc73d08fd760ae4",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.mediapipe-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.mediapipe",
+          "displayName": "Basis MediaPipe Tracking",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Webcam-driven head/neck/hand/finger/body, eye and face tracking that feeds the avatar as fake VR trackers, finger data, gaze and blendshapes. Backed by the MediaPipe Unity Plugin (homuler). Inert until that plugin is installed.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.collections": "2.6.6",
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.settings": "1.0.0-dev.2026.W52.13",
+            "com.github.homuler.mediapipe": "0.16.3-dev.2026.W52.13",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "878d450a587ea482050c5b78dbbb0d232e11b8626d24a5148082c8f6570f287c",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.mediapipe-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -3441,6 +3726,29 @@
           },
           "zipSHA256": "0345bbce391827e3767b4b23a7a5446a4bf7cabc682601c0da0467d6eb29bec6",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.mediaplayer-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.mediaplayer",
+          "displayName": "Basis Media Player",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Permissively-licensed live video for Basis. Decodes RTSP/RTMP/MPEG-TS/fMP4 with the OS hardware codecs (Media Foundation on Windows, MediaCodec on Android) straight into a zero-copy GPU texture \u2014 no transcode server, no UnityEngine.Video.MediaPlayer.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13"
+          },
+          "zipSHA256": "726b16538ee8313c4bc65517f4e4ce6273fa544593b8b88285c9fa44b16606bd",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.mediaplayer-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -3764,6 +4072,35 @@
           },
           "zipSHA256": "baf1e734264698ea0cbb2bd23783cac37dc5c62385ef64debb6442ddbfb05e94",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.openlipsync-0.2.0-dev.2026.W51.12.zip"
+        },
+        "0.2.0-dev.2026.W52.13": {
+          "name": "com.basis.openlipsync",
+          "version": "0.2.0-dev.2026.W52.13",
+          "displayName": "Basis OpenLipSync",
+          "description": "Neural network-based lip sync using ONNX Runtime TCN model, producing 15 MPEG-4 visemes. Adapted from https://github.com/BasisVR/OpenLipSync",
+          "author": {
+            "name": "Basis"
+          },
+          "repository": {
+            "type": "git",
+            "url": "https://github.com/BasisVR/OpenLipSync"
+          },
+          "keywords": [
+            "lipsync",
+            "viseme",
+            "onnx",
+            "openlipsync"
+          ],
+          "license": "Apache-2.0",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W52.13"
+          },
+          "zipSHA256": "6df1a25cc462d2b6b9b7d84d9036e551ecc7176de35b676319a7bb55fc7bd3c4",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.openlipsync-0.2.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -4021,6 +4358,29 @@
           },
           "zipSHA256": "3c630fc5dd283c87d9af8d99a0949eee2abe40a1c5f92d0897ed77f5c225ff53",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.pooltable-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.pooltable",
+          "displayName": "Basis Ported Pooltable",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Allows you to play pool, ported from ",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT AND Unlicense",
+          "dependencies": {
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13"
+          },
+          "zipSHA256": "24bb89a668db8c85109afdccf49681704bc6eb38556891b6b70db89cf2685289",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.pooltable-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -4234,6 +4594,25 @@
           },
           "zipSHA256": "7db2d764c04ea64ac36db17a682c5147a2d7ad2df20edb233d05b24ca7e5a29e",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.profilerintergration-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.profilerintergration",
+          "displayName": "Basis Profiler intergration",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "intergrates with unitys profiler",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.profiling.core": "1.0.3"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "c072a893de287b1d568c7d50fd4928067560b04ac9cb5665c5e304cecc1eff8d",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.profilerintergration-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -4502,6 +4881,30 @@
           },
           "zipSHA256": "ab90208e34a9c91b5b9ac3ba8dc638e8ef098ec405dba24c02332f4b13fc8e80",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.provider.servers-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.provider.servers",
+          "displayName": "Basis Servers Panel",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.basis.settings": "1.0.0-dev.2026.W52.13"
+          },
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.ugui": "2.0.0"
+          },
+          "zipSHA256": "224eeb9a8ea4a64d2bc42dc14af4ae624bc8a919993d99bad293f6c17146da39",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.provider.servers-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -4770,6 +5173,30 @@
           },
           "zipSHA256": "01a5ace64231eb09d846aa6f4244b7e8faed0bd972cc33b8729fa9633304170f",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.sdk-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.sdk",
+          "displayName": "Basis SDK",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "SDK for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "hideInEditor": false,
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.2",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "org.basisvr.bouncycastle": "2.5.0-dev.2026.W52.13",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W52.13"
+          },
+          "zipSHA256": "b1117591d54ce2acaffcf8a9203bad3515a5dc903e9f686a646f39f0b11c7c4f",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.sdk-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5005,6 +5432,27 @@
           },
           "zipSHA256": "b8a134057392488272497035194d7b84a1f594bb4c2cba66fd5eb5986247dd20",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.server-1.0.0-dev.2026.W51.12.zip"
+        },
+        "1.0.0-dev.2026.W52.13": {
+          "name": "com.basis.server",
+          "version": "1.0.0-dev.2026.W52.13",
+          "displayName": "Basis Server",
+          "description": "Core networking default works with litenetlib",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "org.basisvr.bouncycastle": "2.5.0-dev.2026.W52.13",
+            "org.basisvr.generator.equals": "3.2.0-dev.2026.W52.13",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W52.13",
+            "org.basisvr.k4os.compression.lz4": "1.3.8-dev.2026.W52.13",
+            "org.basisvr.base128": "1.2.2-dev.2026.W52.13",
+            "org.basisvr.simplebase": "4.0.2-dev.2026.W52.13"
+          },
+          "zipSHA256": "01561de03a2cb7717c08207106460a59499a56289dbbca19c04e3768793f42e3",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.server-1.0.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5229,6 +5677,26 @@
           },
           "zipSHA256": "d329fcc779f1613d3e6abbbe8639fbc26844babc41529b556f80a9a8ffd457ce",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.settings-1.0.0-dev.2026.W51.12.zip"
+        },
+        "1.0.0-dev.2026.W52.13": {
+          "name": "com.basis.settings",
+          "version": "1.0.0-dev.2026.W52.13",
+          "displayName": "Basis Settings",
+          "description": "Simple Settings Manager system",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "da9dd46ef727c8fdd59ecf20ba005a15e2d5c9fd24ef812bf3918cbccdbec121",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.settings-1.0.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5552,6 +6020,35 @@
           },
           "zipSHA256": "2b4f464ffafa8e43afb1b0e506365555f3d617f0da248e7428729675896f338a",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.shim-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.shim",
+          "displayName": "Basis Shims for CILBOX",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Shims for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "hideInEditor": false,
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.eventdriver": "0.0.1-dev.2026.W52.13",
+            "com.basis.examples": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.framework.editor": "0.0.1-dev.2026.W52.13",
+            "com.basis.mediaplayer": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.basis.settings": "1.0.0-dev.2026.W52.13",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W52.13",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "e7de97a4c7b3ff4ee34550f8f15f0dd39084ba47fa9102c91db5022a178ddcba",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.shim-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5710,6 +6207,20 @@
           "hideInEditor": false,
           "zipSHA256": "3ed874d2ce9a25efb8add8a01a954db25ebe55ddf1739bac7b5238b6b709cdaf",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.textmeshpro-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.textmeshpro",
+          "displayName": "Basis TextMeshPro Resources",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "TextMeshPro essential resources, shaders, fonts, and default assets. Derived from Unity's TextMeshPro package (com.unity.textmeshpro). Licensed under the Unity Companion License.",
+          "author": {
+            "name": "Unity Technologies",
+            "url": "https://unity.com"
+          },
+          "license": "LicenseRef-UnityCompanionLicense",
+          "hideInEditor": false,
+          "zipSHA256": "95feba3fbb2440d9da895181c2c4aca15822ee2f41ebe372966ab3b84f36c6ae",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.textmeshpro-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5857,6 +6368,19 @@
           "license": "MIT",
           "zipSHA256": "7e12d8e0a1b2b1ca30af033b2d2aa4437ccf82d0f845f092bebd6dccc7e4c099",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.basis.visualtrackers-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.basis.visualtrackers",
+          "displayName": "Basis Visual Trackers",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Basis Visual Trackers",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "zipSHA256": "e130f7e1f754adf09bf2cae97d29995ba81a2810924199f6be37006a71faddf5",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.basis.visualtrackers-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -5993,6 +6517,18 @@
           },
           "zipSHA256": "eaa2fcb2dde75155df367eca1ecdf57a241df1c48b92b85a855b465b52cbf690",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.cnlohr.cilbox-0.1.0-dev.2026.W51.12.zip"
+        },
+        "0.1.0-dev.2026.W52.13": {
+          "name": "com.cnlohr.cilbox",
+          "version": "0.1.0-dev.2026.W52.13",
+          "displayName": "Cilbox",
+          "description": "Sandbox C# CIL code with an interpreter",
+          "author": {
+            "name": "cnlohr",
+            "url": "https://github.com/cnlohr"
+          },
+          "zipSHA256": "c27e06b4f3cd0d4388c29a98737104bbbc0cb318e8f41554fe1768f6fea86fff",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.cnlohr.cilbox-0.1.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -6250,6 +6786,29 @@
           },
           "zipSHA256": "b03f9010aff82e7567d2dc71a1bb3e5d652abab5cd1d7b2567dd1d284e9f1cd1",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.cqf.urpvolumetricfog-0.5.6-dev.2026.W51.12.zip"
+        },
+        "0.5.6-dev.2026.W52.13": {
+          "name": "com.cqf.urpvolumetricfog",
+          "version": "0.5.6-dev.2026.W52.13",
+          "displayName": "URP Volumetric Fog",
+          "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
+          "unity": "2022.3",
+          "unityRelease": "18f1",
+          "keywords": [
+            "volumetric",
+            "fog"
+          ],
+          "author": {
+            "name": "Cristian Qiu F\u00e9lez",
+            "email": "cristianqiufelez@gmail.com",
+            "url": "http://cristianqiu.github.io/web"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W52.13"
+          },
+          "zipSHA256": "3351470988b365ad9192f4665dba56316d802fd84cd12a9b9f4e88185bdcb2ec",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.cqf.urpvolumetricfog-0.5.6-dev.2026.W52.13.zip"
         }
       }
     },
@@ -6397,6 +6956,19 @@
           },
           "zipSHA256": "71a679dec083544944358eaa35eb22b253e4bd1aebe0de705a9e0ce6cc3235d3",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.gator-dragon-games.jigglephysics-16.0.1-dev.2026.W51.12.zip"
+        },
+        "16.0.1-dev.2026.W52.13": {
+          "name": "com.gator-dragon-games.jigglephysics",
+          "displayName": "Jiggle Physics",
+          "version": "16.0.1-dev.2026.W52.13",
+          "unity": "2022.3",
+          "description": "A jobs-based relativistic squash-and-stretch jiggle physics solution for transforms in Unity.",
+          "dependencies": {
+            "com.unity.mathematics": "1.0.0",
+            "com.unity.collections": "2.0.0"
+          },
+          "zipSHA256": "74e4bc3a2d1fe16b40403c03724562ac8c7ea2b68b9098843a5b53769c7930b1",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.gator-dragon-games.jigglephysics-16.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -6742,6 +7314,37 @@
           "licenseUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/LICENSE",
           "zipSHA256": "9716671bcb018a21bc074e19e4d89bcd1577e95a62df40220d0f5624c28b99d1",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.github.homuler.mediapipe-0.16.3-dev.2026.W51.12.zip"
+        },
+        "0.16.3-dev.2026.W52.13": {
+          "name": "com.github.homuler.mediapipe",
+          "version": "0.16.3-dev.2026.W52.13",
+          "displayName": "MediaPipe Unity Plugin",
+          "description": "A Unity Plugin to run MediaPipe CalculatorGraph",
+          "unity": "2022.3",
+          "author": {
+            "name": "homuler"
+          },
+          "changelogUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/CHANGELOG.md",
+          "documentationUrl": "https://github.com/homuler/MediaPipeUnityPlugin/wiki",
+          "keywords": [
+            "mediapipe",
+            "MediaPipe"
+          ],
+          "scripts": {
+            "setupSampleDir": "rm -rf $(npm prefix)/Samples~ && mkdir -p $(npm prefix)/Samples~",
+            "copySolutionSamples": "cp -r $(npm prefix)/../../Assets/MediaPipeUnity/Samples $(npm prefix)/Samples~/Solutions",
+            "copyTutorial": "cp -r $(npm prefix)/../../Assets/MediaPipeUnity/Tutorial $(npm prefix)/Samples~/Tutorial",
+            "prepack": "npm run setupSampleDir && npm run copySolutionSamples && npm run copyTutorial",
+            "postpack": "rm -rf $(npm prefix)/Samples~"
+          },
+          "dependencies": {
+            "com.unity.ugui": "1.0.0",
+            "com.unity.test-framework": "1.0.0"
+          },
+          "license": "MIT",
+          "licenseUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/LICENSE",
+          "zipSHA256": "801cc63f642cb0d9d68259f9a4b8c0a6b8863a3cb1ab6760d8aef42be0bb8780",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.github.homuler.mediapipe-0.16.3-dev.2026.W52.13.zip"
         }
       }
     },
@@ -6966,6 +7569,26 @@
           "license": "MIT",
           "zipSHA256": "982fa313f607f96626f3f5d7b6aba2b78bc34602a09d559cf830100f4e30ccff",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.llealloo.audiolink-3.1.2-dev.2026.W51.12.zip"
+        },
+        "3.1.2-dev.2026.W52.13": {
+          "name": "com.llealloo.audiolink",
+          "displayName": "AudioLink",
+          "version": "3.1.2-dev.2026.W52.13",
+          "author": {
+            "name": "Leah Elizabeth",
+            "email": "hello@audiolink.dev",
+            "url": "https://audiolink.dev/"
+          },
+          "unity": "2022.3",
+          "description": "Audio reactive prefabs for VRChat",
+          "gitDependencies": {},
+          "legacyFolders": {
+            "Assets\\AudioLink": ""
+          },
+          "legacyFiles": {},
+          "license": "MIT",
+          "zipSHA256": "60fd9dbec19be8750dc7c3851fabf6b83b5aa0ccd48826ed74b59bfe31a14691",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.llealloo.audiolink-3.1.2-dev.2026.W52.13.zip"
         }
       }
     },
@@ -7080,6 +7703,16 @@
           "license": "Apache-2.0",
           "zipSHA256": "99e90cc1fd3c0c9c288fa286590cee97e69beded1d0ad3e619580f4f743fb264",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.steam.steamaudio-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.steam.steamaudio",
+          "displayName": "Steam Audio",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "Steam Audio made by valve",
+          "hideInEditor": false,
+          "license": "Apache-2.0",
+          "zipSHA256": "3fec785ae3c4f6581ec6ca1ddd9ca0384cb35f3ae53b3cc06c74139e6fa46598",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.steam.steamaudio-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -7227,6 +7860,19 @@
           },
           "zipSHA256": "9a0f736089d0741487f63864fe387ee1b6a827dba85cc4cf5ec1e2850c109ca7",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.steam.steamvr-0.0.2-dev.2026.W51.12.zip"
+        },
+        "0.0.2-dev.2026.W52.13": {
+          "name": "com.steam.steamvr",
+          "displayName": "SteamVR",
+          "version": "0.0.2-dev.2026.W52.13",
+          "description": "SteamVR made by valve, trimmed for Basis (no Behaviour/Poser wrappers).",
+          "hideInEditor": false,
+          "license": "BSD-3-Clause",
+          "vpmDependencies": {
+            "com.valvesoftware.unity.openvr": "1.2.4-dev.2026.W52.13"
+          },
+          "zipSHA256": "979c1c73af58038f9f84d0d63e3ca3b2af53032276a30fe93bf35c3bbf35085b",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.steam.steamvr-0.0.2-dev.2026.W52.13.zip"
         }
       }
     },
@@ -7704,6 +8350,49 @@
           ],
           "zipSHA256": "0150fd9d9b0fce7201ccd9781b9d7c2cf8636a114983fd1bbaddd8f373bb4020",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.unity.render-pipelines.universal-17.5.0-dev.2026.W51.12.zip"
+        },
+        "17.5.0-dev.2026.W52.13": {
+          "name": "com.unity.render-pipelines.universal",
+          "description": "The Universal Render Pipeline (URP) is a prebuilt Scriptable Render Pipeline, made by Unity. URP provides artist-friendly workflows that let you quickly and easily create optimized graphics across a range of platforms, from mobile to high-end consoles and PCs.",
+          "version": "17.5.0-dev.2026.W52.13",
+          "unity": "6000.5",
+          "displayName": "Universal Render Pipeline",
+          "dependencies": {
+            "com.unity.render-pipelines.core": "17.5.0",
+            "com.unity.shadergraph": "17.5.0",
+            "com.unity.render-pipelines.universal-config": "17.5.0"
+          },
+          "keywords": [
+            "graphics",
+            "performance",
+            "rendering",
+            "mobile",
+            "render",
+            "pipeline"
+          ],
+          "samples": [
+            {
+              "displayName": "URP Package Samples",
+              "description": "Collection of scenes showcasing different features of the Universal Render Pipeline.\n \nTo setup the project to use the samples, the URP Package Samples/SharedAssets/Settings/PackageSamplesURPAsset.asset has to be assigned in the Project Settings/Graphics/Set Default Render Pipeline Asset/Default Render pipeline and/or in the Project Settings/Quality/Rendering/Render Pipeline Asset.",
+              "path": "Samples~/URPPackageSamples"
+            },
+            {
+              "displayName": "URP RenderGraph Samples",
+              "description": "Collection of scripts with some examples of RenderGraph and how it is used within the Universal Render Pipeline.",
+              "path": "Samples~/URPRenderGraphSamples"
+            },
+            {
+              "displayName": "Renderer Shader User Value Samples",
+              "description": "Adds a set of examples using Renderer Shader User Value feature.",
+              "path": "Samples~/RendererShaderUserValueSamples",
+              "dependencies": [
+                "com.unity.render-pipelines.core/Samples~/Common",
+                "com.unity.render-pipelines.core/Samples~/RendererShaderUserValue_Common"
+              ]
+            }
+          ],
+          "zipSHA256": "e66a6dbb4bc0e3686a26c23230e7747021052b2ad411e72d03c80e962ccb134c",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.unity.render-pipelines.universal-17.5.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8049,6 +8738,37 @@
           "license": "BSD-3-Clause",
           "zipSHA256": "2812e57f2780ffdaf57956212a2baa5f2dd037e2df60403fd934e9aecb6d221c",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.valvesoftware.unity.openvr-1.2.4-dev.2026.W51.12.zip"
+        },
+        "1.2.4-dev.2026.W52.13": {
+          "name": "com.valvesoftware.unity.openvr",
+          "displayName": "OpenVR XR Plugin",
+          "version": "1.2.4-dev.2026.W52.13",
+          "unity": "2019.4",
+          "description": "Provides rendering support for OpenVR devices in Unity XR. For input please see: https://github.com/ValveSoftware/steamvr_unity_plugin",
+          "keywords": [
+            "openvr",
+            "xr",
+            "virtual",
+            "reality",
+            "xreditorsubsystem",
+            "xrsdk",
+            "steamvr",
+            "vr",
+            "unity",
+            "sdk",
+            "valve"
+          ],
+          "dependencies": {
+            "com.unity.xr.management": "3.2.13",
+            "com.unity.ugui": "1.0.0",
+            "com.unity.xr.legacyinputhelpers": "2.1.4"
+          },
+          "author": "Valve Corporation",
+          "hideInEditor": false,
+          "homepage": "https://github.com/ValveSoftware/unity-xr-plugin",
+          "license": "BSD-3-Clause",
+          "zipSHA256": "2b161e482cea0ad831481ada6856619fc42b4dde1cd63be4c5d36cd560dec29a",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.valvesoftware.unity.openvr-1.2.4-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8152,6 +8872,15 @@
           "license": "MIT AND BSD-3-Clause",
           "zipSHA256": "9eb541c66a3f152fd77f8402f09e9e54da3658fa76c26f58ad33db552a489c13",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/com.xiph.rnnoise-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "com.xiph.rnnoise",
+          "displayName": "RNNoise",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "RNNoise.Net https://github.com/Yellow-Dog-Man/RNNoise.Net and https://github.com/xiph/rnnoise",
+          "license": "MIT AND BSD-3-Clause",
+          "zipSHA256": "08e2ca32e19b9c081fefe13ca8c1971cf4526e1d7dad87d74ca84e3ccf0db3a4",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/com.xiph.rnnoise-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8442,6 +9171,32 @@
           "documentationUrl": "https://docs.hai-vr.dev/docs/basis",
           "changelogUrl": "https://docs.hai-vr.dev/docs/basis/changelogs",
           "zipSHA256": "9ed449d0d4d46412991bd4bd5bea753bf6afa0293dbc990b1d83d1f484e96595"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "dev.hai-vr.basis.comms",
+          "displayName": "HVR Basis Comms",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "HVR Basis Comms",
+          "author": {
+            "name": "Ha\u00ef~"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W52.13",
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13",
+            "com.basis.server": "1.0.0-dev.2026.W52.13",
+            "com.basis.shim": "0.0.1-dev.2026.W52.13",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W52.13",
+            "nuget.meamod.dns": "1.0.71-dev.2026.W52.13"
+          },
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/dev.hai-vr.basis.comms-0.0.1-dev.2026.W52.13.zip",
+          "documentationUrl": "https://docs.hai-vr.dev/docs/basis",
+          "changelogUrl": "https://docs.hai-vr.dev/docs/basis/changelogs",
+          "zipSHA256": "bf686e0f2415b62b98447131b705198670f5eada8906ac5bf5d04922c571aed1"
         }
       }
     },
@@ -8578,6 +9333,18 @@
           },
           "zipSHA256": "da51106546e890c79759da9dc0129e0d1fac078b28e013df232c91f94ff86818",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/dev.hai-vr.basis.ndmf-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "dev.hai-vr.basis.ndmf",
+          "displayName": "HVR Basis NDMF Hook",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "HVR Basis NDMF Hook",
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "90e6a0b91f06f55be6a7b1774fe3dc946e344fcd7e6804c7f3b74e27bc1238e7",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/dev.hai-vr.basis.ndmf-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8703,6 +9470,17 @@
           },
           "zipSHA256": "840fe71a42781c8dddf852b1c25c109a9a937b3ffcd85553e8a587c07db4c1e2",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/dev.hai-vr.hvr.license-review-0.0.1-dev.2026.W51.12.zip"
+        },
+        "0.0.1-dev.2026.W52.13": {
+          "name": "dev.hai-vr.hvr.license-review",
+          "displayName": "HVR License Review",
+          "version": "0.0.1-dev.2026.W52.13",
+          "description": "HVR License Review",
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W52.13"
+          },
+          "zipSHA256": "f3ba1365c4a94e2906b821b9e9daed28560c794b9f329e7bee77a3c463e5d324",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/dev.hai-vr.hvr.license-review-0.0.1-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8828,6 +9606,17 @@
           "licensesUrl": "https://github.com/meamod/MeaMod.DNS/blob/0579a168db101a253d0e009324557964696727f3/LICENSE",
           "zipSHA256": "0eea387b245fb40590983471d7a9a030c5a5ee11d6c59274fea21aee1a84f9a1",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/nuget.meamod.dns-1.0.71-dev.2026.W51.12.zip"
+        },
+        "1.0.71-dev.2026.W52.13": {
+          "name": "nuget.meamod.dns",
+          "displayName": "MeaMod.DNS",
+          "version": "1.0.71-dev.2026.W52.13",
+          "description": "",
+          "author": "James Weston",
+          "license": "MIT",
+          "licensesUrl": "https://github.com/meamod/MeaMod.DNS/blob/0579a168db101a253d0e009324557964696727f3/LICENSE",
+          "zipSHA256": "56802c925517a301ce46671079c4b07eac4f7bf7b48fb314865c4813fa5da1dd",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/nuget.meamod.dns-1.0.71-dev.2026.W52.13.zip"
         }
       }
     },
@@ -8986,6 +9775,20 @@
           "license": "MIT",
           "zipSHA256": "1a451702821635163df0d1231b15fc01bceba989593dcfbe882c833d290ee767",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.base128-1.2.2-dev.2026.W51.12.zip"
+        },
+        "1.2.2-dev.2026.W52.13": {
+          "name": "org.basisvr.base128",
+          "version": "1.2.2-dev.2026.W52.13",
+          "displayName": "Base128",
+          "description": "binary serializing and deserializing integer types as variable length integers.",
+          "documentationUrl": "https://github.com/Wojmik/Base128",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "a39312c6e23e6d744a49745d2572916dbf88861e673343e02d33fcb830249618",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.base128-1.2.2-dev.2026.W52.13.zip"
         }
       }
     },
@@ -9144,6 +9947,20 @@
           "license": "MIT",
           "zipSHA256": "84be3c005eeb778ee46bf83d6bea838cf5f7fa4946e6da1161daa51f77851307",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.bouncycastle-2.5.0-dev.2026.W51.12.zip"
+        },
+        "2.5.0-dev.2026.W52.13": {
+          "name": "org.basisvr.bouncycastle",
+          "version": "2.5.0-dev.2026.W52.13",
+          "displayName": "BouncyCastle.Cryptography",
+          "description": "The Bouncy Castle Cryptography library",
+          "documentationUrl": "https://github.com/bcgit/bc-csharp",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "84d65eba9d158006e8c16f3f97dc7da276e4adcfe1da56d0358652ac192d99dc",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.bouncycastle-2.5.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -9302,6 +10119,20 @@
           "license": "MIT",
           "zipSHA256": "a80c5ed23164b2c0f7e7510cd9de60e7778b88d4e3f56ac61a795920a213ffc5",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.generator.equals-3.2.0-dev.2026.W51.12.zip"
+        },
+        "3.2.0-dev.2026.W52.13": {
+          "name": "org.basisvr.generator.equals",
+          "version": "3.2.0-dev.2026.W52.13",
+          "displayName": "Generator.Equals",
+          "description": "A source code generator for automatically implementing IEquatable<T> using only attributes.",
+          "documentationUrl": "https://github.com/diegofrata/Generator.Equals",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "252917635eedccd7cd3083bcc6bb8dfd28e47cf8bc8e2b4120b9a1610ea87e73",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.generator.equals-3.2.0-dev.2026.W52.13.zip"
         }
       }
     },
@@ -9460,6 +10291,20 @@
           "license": "MIT",
           "zipSHA256": "989f2c5a2f8bce12cc333ab4c0e46ac4d29655c68a502553016b34d3662e922a",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.k4os.compression.lz4-1.3.8-dev.2026.W51.12.zip"
+        },
+        "1.3.8-dev.2026.W52.13": {
+          "name": "org.basisvr.k4os.compression.lz4",
+          "version": "1.3.8-dev.2026.W52.13",
+          "displayName": "K4os.Compression.LZ4",
+          "description": "Port of LZ4 compression algorithm for .NET. Used by Basis server-side avatar bundle compression.",
+          "documentationUrl": "https://github.com/MiloszKrajewski/K4os.Compression.LZ4",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "cc4d8352f33e5e9e8e1b81834dce408eda1ffc6a26c6a0d410b0d8cfc3576c01",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.k4os.compression.lz4-1.3.8-dev.2026.W52.13.zip"
         }
       }
     },
@@ -9618,6 +10463,20 @@
           "license": "MIT",
           "zipSHA256": "4c1ce2262c4bd8ee0a0b1374318fbe52cd112aecd62028732f65dd507d0abd2e",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.newtonsoft.json-13.0.3-dev.2026.W51.12.zip"
+        },
+        "13.0.3-dev.2026.W52.13": {
+          "name": "org.basisvr.newtonsoft.json",
+          "version": "13.0.3-dev.2026.W52.13",
+          "displayName": "Newtonsoft.Json",
+          "description": "High-performance JSON framework",
+          "documentationUrl": "https://github.com/JamesNK/Newtonsoft.Json",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "fa86f6427cce0cac58983e2670739322ebcd91abec10119ca64f7a14f032423b",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.newtonsoft.json-13.0.3-dev.2026.W52.13.zip"
         }
       }
     },
@@ -9776,6 +10635,20 @@
           "license": "MIT",
           "zipSHA256": "931c2207981d0d5cd59366727af7b02055a78baa2cdbee6712d5c2c0377d5635",
           "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W51.12/org.basisvr.simplebase-4.0.2-dev.2026.W51.12.zip"
+        },
+        "4.0.2-dev.2026.W52.13": {
+          "name": "org.basisvr.simplebase",
+          "version": "4.0.2-dev.2026.W52.13",
+          "displayName": "SimpleBase",
+          "description": "Base16, Base32, Base58, Base85 encoding/decoding library",
+          "documentationUrl": "https://github.com/ssg/SimpleBase",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "24e3f33ebb6120aa5037c04255185a42356d62c1ad3ec7df1e66f679c985c474",
+          "url": "https://github.com/dark-swordsman/Basis/releases/download/vpm-2026-W52.13/org.basisvr.simplebase-4.0.2-dev.2026.W52.13.zip"
         }
       }
     }
